@@ -1,0 +1,16 @@
+.DS_Store
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.tmp
+*.unitypackage
+/Library/
+/Temp/
+/obj/
+/bin/
+/Logs/
+/UserSettings/

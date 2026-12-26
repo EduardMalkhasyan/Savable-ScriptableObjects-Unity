@@ -1,0 +1,37 @@
+{
+  "name": "com.savablescriptableobjects.unity",
+  "displayName": "Savable ScriptableObjects",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Save and restore ScriptableObject data with JSON, PlayerPrefs, versioned migrations, packaged defaults and editor inspection tools.",
+  "license": "MIT",
+  "author": {
+    "name": "Eduard Malkhasyan",
+    "url": "https://github.com/EduardMalkhasyan"
+  },
+  "keywords": [
+    "save",
+    "scriptableobject",
+    "json",
+    "playerprefs"
+  ],
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.unity.modules.imgui": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "First Save",
+      "description": "Save a coin balance, reload it and verify the result in Edit Mode.",
+      "path": "Samples~/FirstSave"
+    },
+    {
+      "displayName": "Player and Level Data",
+      "description": "Store player stats and level progress by ID. Install Serializable Dictionary first. Skip if you already define PlayerData or LevelsData.",
+      "path": "Samples~/PlayerAndLevelData"
+    }
+  ],
+  "documentationUrl": "https://github.com/EduardMalkhasyan/Savable-ScriptableObjects-Unity#readme",
+  "changelogUrl": "https://github.com/EduardMalkhasyan/Savable-ScriptableObjects-Unity/releases/tag/v1.0.0",
+  "licensesUrl": "https://github.com/EduardMalkhasyan/Savable-ScriptableObjects-Unity/blob/v1.0.0/LICENSE"
+}

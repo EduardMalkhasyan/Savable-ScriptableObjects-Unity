@@ -1,0 +1,6 @@
+{
+  "name": "SavableScriptableObjects.Editor",
+  "rootNamespace": "Project.Tools.SOHelp",
+  "references": ["SavableScriptableObjects"],
+  "includePlatforms": ["Editor"]
+}
